@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-Powered JAMB & SSCE Quiz</title>
+<link rel="stylesheet" href="Quiz 1.css">
+</head>
+<body>
+  <header>
+    <h1>🚀 Visionflux Quiz Hub</h1>
+    <p>Practice Maths, English, Chemistry, Biology & Physics for JAMB</p>
+  </header>
+
+  <!-- Home Page -->
+  <section id="home" class="home-section">
+    <h2>Select a Subject to Start</h2>
+    <div class="subjects">
+      <button onclick="startQuiz('Maths')">Maths</button>
+      <button onclick="startQuiz('English')">English</button>
+      <button onclick="startQuiz('Chemistry')">Chemistry</button>
+      <button onclick="startQuiz('Biology')">Biology</button>
+      <button onclick="startQuiz('Physics')">Physics</button>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section id="quiz" class="hidden">
+    <h2 id="quiz-subject"></h2>
+    <div id="question-container"></div>
+    <button id="next-btn" onclick="nextQuestion()">Next</button>
+  </section>
+
+  <!-- Result Section -->
+  <section id="result" class="hidden">
+    <h2>🎉 Quiz Completed!</h2>
+    <p>Your Score: <span id="score"></span></p>
+    <button onclick="restartQuiz()">Try Another Quiz</button>
+  </section>
+
+<script src="Quiz 1.js"></script>
+</body>
+</html>
